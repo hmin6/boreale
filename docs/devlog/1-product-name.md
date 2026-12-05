@@ -31,7 +31,7 @@ exists.
 - **Auroracle**, a candidate from the plan, is already an App Store aurora forecast app.
   Glowcast is taken by two weather apps.
 - Most short names fail on `.vercel.app` rather than on GitHub or PyPI.
-- The plan doc is a Claude Doc that Claude Code can't reach, so it's updated by hand.
+- The plan doc lives outside the repo and can't be reached from here, so it's updated by hand.
 
 ## What I learned
 What surprised me most was how few names survived live checks. Of 13 candidates, most
