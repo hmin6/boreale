@@ -14,6 +14,9 @@ leakage rules and the math-map rule are added with the scaffold (#2).
 - Merge with: `gh pr merge <n> --squash --subject "<type>: <summary> (#<n>)" --body "" --delete-branch`
 - Never push directly to main.
 - Never add Co-Authored-By lines to commits or "Generated with Claude Code" to PRs.
+- Don't mention Claude in checkbox notes, issue or PR bodies, comments, devlogs or docs.
+  Write a verification note as "Verified: <evidence>" (run link, commit, event log line,
+  email time).
 
 ## Working rules
 - Small, focused changes; explain non-obvious code so I can learn from it
